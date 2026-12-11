@@ -134,6 +134,10 @@ Use these requests after starting the application:
  
 <img width="956" height="501" alt="Screenshot 2026-12-11 120210" src="https://github.com/user-attachments/assets/3a9c37a4-e601-421b-ac17-142829a289d7" />
 
+
+##  Assignment PDF
+[report.pdf](https://github.com/user-attachments/files/36199699/report.pdf)
+
  
 ## Notes
  
